@@ -29,6 +29,7 @@
             --neon-green: #00ff66;
             --neon-purple: #b829ff;
             --neon-orange: #ff5f1f;
+            --neon-blue: #2979ff;
             --dark-bg: #0a0a12;
             --card-bg: rgba(18, 18, 32, 0.75);
             --locked-color: #2a2a3a;
@@ -164,6 +165,15 @@
             box-shadow: 0 0 20px rgba(255, 95, 31, 0.45), inset 0 0 15px rgba(255, 95, 31, 0.25);
         }
 
+        .quest-card.w7-card {
+            border-color: rgba(41, 121, 255, 0.35);
+        }
+
+        .quest-card.w7-card:hover {
+            border-color: var(--neon-blue);
+            box-shadow: 0 0 20px rgba(41, 121, 255, 0.45), inset 0 0 15px rgba(41, 121, 255, 0.25);
+        }
+
         /* Locked Card */
         .locked-card {
             background: rgba(15, 15, 22, 0.6);
@@ -227,7 +237,7 @@
                 SYSTEM: ONLINE
             </span>
             <span class="tracking-widest">USER_ID: #DEV-2026-X</span>
-            <span>LEVEL: 06 / 18</span>
+            <span>LEVEL: 07 / 18</span>
         </div>
 
         <!-- Avatar Container -->
@@ -401,20 +411,29 @@
                 </div>
             </a>
 
-            <!-- ================= LOCKED QUESTS (7 - 18) ================= -->
+            <!-- Week 7 (Active) -->
+            <a href="w7/index.html" class="quest-card w7-card p-4 flex flex-col justify-between min-h-[130px] group">
+                <div class="hud-corner hud-tl" style="border-color: var(--neon-blue);"></div>
+                <div class="hud-corner hud-br" style="border-color: var(--neon-blue);"></div>
 
-            <!-- Week 7 -->
-            <div class="locked-card p-4 flex flex-col justify-between min-h-[130px]">
-                <div class="flex justify-between items-start">
-                    <span class="text-xs font-mono text-gray-600">STAGE_07</span>
-                    <span class="text-sm">🔒</span>
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-blue-400 font-mono">STAGE_07</span>
+                    <span class="status-badge bg-blue-500/20 text-blue-300 border border-blue-400/50 font-bold">CLEARED</span>
                 </div>
+
                 <div>
-                    <h3 class="text-sm font-bold text-gray-500">Week 7 - 未解鎖</h3>
-                    <p class="text-[11px] text-gray-600 mt-1">任務鎖定中 (LOCKED)</p>
+                    <h3 class="text-base font-bold text-white group-hover:text-blue-300 transition-colors">
+                        Week 7 - 地圖
+                    </h3>
+                    <p class="text-[11px] text-gray-400 mt-1 font-mono">互動式座標標記與地理探索系統</p>
                 </div>
-                <div class="text-[10px] text-gray-600 tracking-widest text-right mt-2 font-mono">RESTRICTED</div>
-            </div>
+
+                <div class="flex justify-end items-center mt-3 pt-2 border-t border-blue-500/20 text-xs text-blue-400 group-hover:translate-x-1 transition-transform">
+                    ENTER STAGE ➔
+                </div>
+            </a>
+
+            <!-- ================= LOCKED QUESTS (8 - 18) ================= -->
 
             <!-- Week 8 -->
             <div class="locked-card p-4 flex flex-col justify-between min-h-[130px]">
